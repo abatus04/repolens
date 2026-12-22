@@ -1,0 +1,832 @@
+{
+  "revisions": {
+    "syncwave": "e51cf396f94de5aaf3efe18aadd0bb199ef45ad5",
+    "stackshift": "3e9ff3719fed6da1dee8e637c7553b86210db856",
+    "accessforge": "f87686e94e946f91d7157f2f17cff924b1d50f04"
+  },
+  "metrics": {
+    "answerable": 24,
+    "unsupported": 6,
+    "bm25_hit1": 17,
+    "bm25_hit2": 24,
+    "bm25_hit5": 24,
+    "hybrid_hit1": 19,
+    "hybrid_hit2": 24,
+    "hybrid_hit5": 24,
+    "cited": 20,
+    "pattern_and_citation": 17,
+    "correct_abstentions": 6,
+    "median_ms": 2587.0
+  },
+  "rows": [
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "How long is the diagnostics batch window in milliseconds?",
+        "path": "server/diagnosticsBatch.js",
+        "line": 6,
+        "reference": "100 ms",
+        "pattern": "100"
+      },
+      "bm25": 2,
+      "hybrid": 1,
+      "result": {
+        "repo": "syncwave",
+        "question": "How long is the diagnostics batch window in milliseconds?",
+        "status": "answered",
+        "answer": "The diagnostics batch window is 100 ms.",
+        "source": {
+          "repo": "syncwave",
+          "path": "server/diagnosticsBatch.js",
+          "start": 1,
+          "end": 6,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/server/diagnosticsBatch.js#L1-L6"
+        },
+        "line": 6,
+        "quote": "const WINDOW_MS = 100;",
+        "search_ms": 2,
+        "total_ms": 2065
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "How long do Redis checkpoints live in seconds?",
+        "path": "server/checkpoints.js",
+        "line": 5,
+        "reference": "300 seconds",
+        "pattern": "300"
+      },
+      "bm25": 2,
+      "hybrid": 2,
+      "result": {
+        "repo": "syncwave",
+        "question": "How long do Redis checkpoints live in seconds?",
+        "status": "answered",
+        "answer": "Redis checkpoints live for 300 seconds.",
+        "source": {
+          "repo": "syncwave",
+          "path": "server/checkpoints.js",
+          "start": 1,
+          "end": 6,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/server/checkpoints.js#L1-L6"
+        },
+        "line": 5,
+        "quote": "const TTL_SECONDS = 300;",
+        "search_ms": 2,
+        "total_ms": 2042
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "What is the upload token TTL in milliseconds?",
+        "path": "server/uploadTokens.js",
+        "line": 9,
+        "reference": "30,000 ms",
+        "pattern": "30000"
+      },
+      "bm25": 2,
+      "hybrid": 2,
+      "result": {
+        "repo": "syncwave",
+        "question": "What is the upload token TTL in milliseconds?",
+        "status": "answered",
+        "answer": "The upload token TTL is 30,000 milliseconds.",
+        "source": {
+          "repo": "syncwave",
+          "path": "server/uploadTokens.js",
+          "start": 1,
+          "end": 9,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/server/uploadTokens.js#L1-L9"
+        },
+        "line": 9,
+        "quote": "const TOKEN_TTL_MS = 30_000;",
+        "search_ms": 2,
+        "total_ms": 2469
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "How long does an empty room survive before cleanup?",
+        "path": "server/roomManager.js",
+        "line": 10,
+        "reference": "30 seconds",
+        "pattern": "30"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "syncwave",
+        "question": "How long does an empty room survive before cleanup?",
+        "status": "answered",
+        "answer": "An empty room survives for 30 seconds before being deleted.",
+        "source": {
+          "repo": "syncwave",
+          "path": "server/roomManager.js",
+          "start": 1,
+          "end": 10,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/server/roomManager.js#L1-L10"
+        },
+        "line": 10,
+        "quote": "let ROOM_CLEANUP_GRACE_MS = 30_000; // how long an empty room survives before being deleted",
+        "search_ms": 3,
+        "total_ms": 2558
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "What is the default sample count for clock sync?",
+        "path": "client/src/clockSync.js",
+        "line": 7,
+        "reference": "9 samples",
+        "pattern": "9"
+      },
+      "bm25": 2,
+      "hybrid": 2,
+      "result": {
+        "repo": "syncwave",
+        "question": "What is the default sample count for clock sync?",
+        "status": "answered",
+        "answer": "The default sample count for clock sync is 9.",
+        "source": {
+          "repo": "syncwave",
+          "path": "client/src/clockSync.js",
+          "start": 1,
+          "end": 9,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/client/src/clockSync.js#L1-L9"
+        },
+        "line": 7,
+        "quote": "const DEFAULT_SAMPLE_COUNT = 9;",
+        "search_ms": 5,
+        "total_ms": 2183
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "How many consecutive drift violations are required by default?",
+        "path": "client/src/driftMonitor.js",
+        "line": 6,
+        "reference": "2 violations",
+        "pattern": "2"
+      },
+      "bm25": 2,
+      "hybrid": 2,
+      "result": {
+        "repo": "syncwave",
+        "question": "How many consecutive drift violations are required by default?",
+        "status": "answered",
+        "answer": "The default required consecutive violations are 2.",
+        "source": {
+          "repo": "syncwave",
+          "path": "client/src/driftMonitor.js",
+          "start": 1,
+          "end": 9,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/client/src/driftMonitor.js#L1-L9"
+        },
+        "line": 6,
+        "quote": "export const DEFAULT_REQUIRED_CONSECUTIVE_VIOLATIONS = 2;",
+        "search_ms": 3,
+        "total_ms": 2277
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "What scheduling lead in milliseconds is used for recovery?",
+        "path": "client/src/recoveryState.js",
+        "line": 23,
+        "reference": "300 ms",
+        "pattern": "300"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "syncwave",
+        "question": "What scheduling lead in milliseconds is used for recovery?",
+        "status": "answered",
+        "answer": "The scheduling lead in milliseconds used for recovery is 300 ms.",
+        "source": {
+          "repo": "syncwave",
+          "path": "client/src/recoveryState.js",
+          "start": 1,
+          "end": 23,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/client/src/recoveryState.js#L1-L23"
+        },
+        "line": 23,
+        "quote": "export const RECOVERY_SCHEDULING_LEAD_MS = 300;",
+        "search_ms": 3,
+        "total_ms": 2668
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "Why read the live room at diagnostics flush time?",
+        "path": "server/diagnosticsBatch.js",
+        "line": 4,
+        "reference": "A newer seek or leave must win.",
+        "pattern": "seek|leave"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "syncwave",
+        "question": "Why read the live room at diagnostics flush time?",
+        "status": "answered",
+        "answer": "The live room is read at diagnostics flush time to ensure that a newer seek or leave wins, as it provides the most up-to-date information about the room's state.",
+        "source": {
+          "repo": "syncwave",
+          "path": "server/diagnosticsBatch.js",
+          "start": 1,
+          "end": 6,
+          "url": "https://github.com/abatus04/syncwave/blob/e51cf396f94de5aaf3efe18aadd0bb199ef45ad5/server/diagnosticsBatch.js#L1-L6"
+        },
+        "line": 4,
+        "quote": "// the flush. Read the live room at flush time so a newer seek or leave wins.",
+        "search_ms": 3,
+        "total_ms": 4406
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "Which Spotify OAuth scopes allow premium playback?"
+      },
+      "bm25": null,
+      "hybrid": null,
+      "result": {
+        "repo": "syncwave",
+        "question": "Which Spotify OAuth scopes allow premium playback?",
+        "status": "abstained",
+        "reason": "weak_match",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 3,
+        "total_ms": 3
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "syncwave",
+        "question": "Which S3 bucket stores uploaded songs?"
+      },
+      "bm25": null,
+      "hybrid": null,
+      "result": {
+        "repo": "syncwave",
+        "question": "Which S3 bucket stores uploaded songs?",
+        "status": "abstained",
+        "reason": "no_evidence",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 3,
+        "total_ms": 3
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "What is the node cap in the search implementation?",
+        "path": "src/search.cpp",
+        "line": 32,
+        "reference": "240,000 nodes",
+        "pattern": "240000"
+      },
+      "bm25": 2,
+      "hybrid": 2,
+      "result": {
+        "repo": "stackshift",
+        "question": "What is the node cap in the search implementation?",
+        "status": "answered",
+        "answer": "The node cap in the search implementation is 240000.",
+        "source": {
+          "repo": "stackshift",
+          "path": "src/search.cpp",
+          "start": 23,
+          "end": 33,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/src/search.cpp#L23-L33"
+        },
+        "line": 32,
+        "quote": "constexpr int NodeCap = 240000;",
+        "search_ms": 3,
+        "total_ms": 2405
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "How does weighted search rank a state in terms of g and h?",
+        "path": "src/search.cpp",
+        "line": 67,
+        "reference": "g + 2*h",
+        "pattern": "g\\+2\\*?h"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "How does weighted search rank a state in terms of g and h?",
+        "status": "answered",
+        "answer": "Weighted search ranks a state in terms of g and h by adding twice the heuristic value h to the current cost g.",
+        "source": {
+          "repo": "stackshift",
+          "path": "src/search.cpp",
+          "start": 64,
+          "end": 69,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/src/search.cpp#L64-L69"
+        },
+        "line": 67,
+        "quote": "if (opt.method == Method::Weighted) return g + 2*h;",
+        "search_ms": 2,
+        "total_ms": 3049
+      },
+      "pass": false,
+      "review": "Scoring note. The explanation correctly describes g + 2h in words. The formula pattern missed it."
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "What happens when recursive search reaches its depth limit?",
+        "path": "src/search.cpp",
+        "line": 141,
+        "reference": "Set status to depth and return Infinite.",
+        "pattern": "infinite"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "What happens when recursive search reaches its depth limit?",
+        "status": "answered",
+        "answer": "When recursive search reaches its depth limit, the status of the result is set to 'depth'.",
+        "source": {
+          "repo": "stackshift",
+          "path": "src/search.cpp",
+          "start": 131,
+          "end": 154,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/src/search.cpp#L131-L154"
+        },
+        "line": 141,
+        "quote": "if (depth >= 128) { result.status = \"depth\"; return Infinite; }",
+        "search_ms": 2,
+        "total_ms": 2616
+      },
+      "pass": false,
+      "review": "Partial answer. At depth 128 the solver also returns Infinite."
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "What is the default budget in Options?",
+        "path": "include/yard.hpp",
+        "line": 59,
+        "reference": "30,000",
+        "pattern": "30000"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "What is the default budget in Options?",
+        "status": "answered",
+        "answer": "The default budget is 30000.",
+        "source": {
+          "repo": "stackshift",
+          "path": "include/yard.hpp",
+          "start": 56,
+          "end": 61,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/include/yard.hpp#L56-L61"
+        },
+        "line": 59,
+        "quote": "int budget = 30000;",
+        "search_ms": 3,
+        "total_ms": 5627
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "What must be on top for a move to the truck to be legal?",
+        "path": "src/yard.cpp",
+        "line": 56,
+        "reference": "The next item in the required order.",
+        "pattern": "next"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "What must be on top for a move to the truck to be legal?",
+        "status": "answered",
+        "answer": "The top element of the column from which the move is being made must be equal to the order of the next truck in the route.",
+        "source": {
+          "repo": "stackshift",
+          "path": "src/yard.cpp",
+          "start": 54,
+          "end": 64,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/src/yard.cpp#L54-L64"
+        },
+        "line": 56,
+        "quote": "if (m.to == Truck) return top(s.cols[m.from]) == r.order[s.next];",
+        "search_ms": 3,
+        "total_ms": 3120
+      },
+      "pass": true,
+      "review": "Misleading answer. The top container must match the next requested container in r.order. There is only one truck."
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "Why does symmetry sort only the lookup key?",
+        "path": "src/yard.cpp",
+        "line": 86,
+        "reference": "Replay needs real column indices.",
+        "pattern": "replay|indice"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "Why does symmetry sort only the lookup key?",
+        "status": "answered",
+        "answer": "Symmetry sorts only the lookup key to ensure that replay uses real column indices, which are necessary for the correct operation of the algorithm.",
+        "source": {
+          "repo": "stackshift",
+          "path": "src/yard.cpp",
+          "start": 85,
+          "end": 91,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/src/yard.cpp#L85-L91"
+        },
+        "line": 86,
+        "quote": "// Only the lookup key is sorted. Replay must use real column indices.",
+        "search_ms": 2,
+        "total_ms": 3016
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "What is the maximum stack height in the yard?",
+        "path": "include/yard.hpp",
+        "line": 10,
+        "reference": "6",
+        "pattern": "6"
+      },
+      "bm25": 2,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "What is the maximum stack height in the yard?",
+        "status": "answered",
+        "answer": "The maximum stack height in the yard is 6.",
+        "source": {
+          "repo": "stackshift",
+          "path": "include/yard.hpp",
+          "start": 1,
+          "end": 10,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/include/yard.hpp#L1-L10"
+        },
+        "line": 10,
+        "quote": "constexpr int MaxStacks = 6, MaxHeight = 6, Truck = -1;",
+        "search_ms": 2,
+        "total_ms": 1989
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "When does improve prune a previously seen state?",
+        "path": "src/search.cpp",
+        "line": 60,
+        "reference": "Existing cost is less than or equal to g.",
+        "pattern": "<=|equal"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "stackshift",
+        "question": "When does improve prune a previously seen state?",
+        "status": "answered",
+        "answer": "When improve prunes a previously seen state, it checks if the current state's cost is less than or equal to the previously recorded cost.",
+        "source": {
+          "repo": "stackshift",
+          "path": "src/search.cpp",
+          "start": 52,
+          "end": 63,
+          "url": "https://github.com/abatus04/stackshift/blob/3e9ff3719fed6da1dee8e637c7553b86210db856/src/search.cpp#L52-L63"
+        },
+        "line": 60,
+        "quote": "if (it->second <= g) { ++result.pruned; return false; }",
+        "search_ms": 2,
+        "total_ms": 3581
+      },
+      "pass": true,
+      "review": "Incorrect comparison. The solver prunes when the previously stored cost is less than or equal to the new cost g. The answer reverses the operands."
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "Which CUDA kernel accelerates graph search?"
+      },
+      "bm25": null,
+      "hybrid": null,
+      "result": {
+        "repo": "stackshift",
+        "question": "Which CUDA kernel accelerates graph search?",
+        "status": "abstained",
+        "reason": "no_evidence",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 2,
+        "total_ms": 2
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "stackshift",
+        "question": "What PostgreSQL table stores solved yards?"
+      },
+      "bm25": null,
+      "hybrid": null,
+      "result": {
+        "repo": "stackshift",
+        "question": "What PostgreSQL table stores solved yards?",
+        "status": "abstained",
+        "reason": "weak_match",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 2,
+        "total_ms": 2
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "When does the access JWT expire?",
+        "path": "src/core.ts",
+        "line": 157,
+        "reference": "5 minutes",
+        "pattern": "5m|5minute|300second"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "When does the access JWT expire?",
+        "status": "abstained",
+        "reason": "invalid_quote",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 2,
+        "total_ms": 3549
+      },
+      "pass": false,
+      "review": "Missed answer. The access token expires in five minutes.",
+      "reference_url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/core.ts#L157"
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "What memoryCost is configured for password hashing?",
+        "path": "src/core.ts",
+        "line": 100,
+        "reference": "19456",
+        "pattern": "19456"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "What memoryCost is configured for password hashing?",
+        "status": "answered",
+        "answer": "The memory cost for password hashing is 19456.",
+        "source": {
+          "repo": "accessforge",
+          "path": "src/core.ts",
+          "start": 89,
+          "end": 102,
+          "url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/core.ts#L89-L102"
+        },
+        "line": 100,
+        "quote": "hash(p, { memoryCost: 19456, timeCost: 2, parallelism: 1 });",
+        "search_ms": 2,
+        "total_ms": 2216
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "How does the mail outbox query skip rows locked by other workers?",
+        "path": "src/mail.ts",
+        "line": 55,
+        "reference": "FOR UPDATE SKIP LOCKED",
+        "pattern": "skiplocked"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "How does the mail outbox query skip rows locked by other workers?",
+        "status": "abstained",
+        "reason": "invalid_quote",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 2,
+        "total_ms": 10208
+      },
+      "pass": false,
+      "review": "Missed answer. The query uses FOR UPDATE SKIP LOCKED.",
+      "reference_url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/mail.ts#L55"
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "Which audit event is recorded for refresh reuse?",
+        "path": "src/sessions.ts",
+        "line": 81,
+        "reference": "session.refresh_reuse",
+        "pattern": "session\\.refreshreuse"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "Which audit event is recorded for refresh reuse?",
+        "status": "abstained",
+        "reason": "invalid_quote",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 2,
+        "total_ms": 6617
+      },
+      "pass": false,
+      "review": "Missed answer. The audit event is session.refresh_reuse.",
+      "reference_url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/sessions.ts#L81"
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "How long are grants cached in Redis by the organization permission check?",
+        "path": "src/orgs.ts",
+        "line": 143,
+        "reference": "120 seconds",
+        "pattern": "120|2min"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "How long are grants cached in Redis by the organization permission check?",
+        "status": "abstained",
+        "reason": "invalid_quote",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 4,
+        "total_ms": 7144
+      },
+      "pass": false,
+      "review": "Missed answer. The grant cache expires after 120 seconds.",
+      "reference_url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/orgs.ts#L143"
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "Which permission is added to the manager list to form permissions?",
+        "path": "src/orgs.ts",
+        "line": 24,
+        "reference": "audit.read",
+        "pattern": "audit\\.read"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "Which permission is added to the manager list to form permissions?",
+        "status": "answered",
+        "answer": "The permission 'audit.read' is added to the manager list to form the permissions.",
+        "source": {
+          "repo": "accessforge",
+          "path": "src/orgs.ts",
+          "start": 17,
+          "end": 29,
+          "url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/orgs.ts#L17-L29"
+        },
+        "line": 24,
+        "quote": "export const permissions = [...manager, \"audit.read\"];",
+        "search_ms": 3,
+        "total_ms": 2664
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "What login limit is applied per IP?",
+        "path": "src/auth.ts",
+        "line": 108,
+        "reference": "40",
+        "pattern": "40"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "What login limit is applied per IP?",
+        "status": "answered",
+        "answer": "The login limit is applied per IP.",
+        "source": {
+          "repo": "accessforge",
+          "path": "src/auth.ts",
+          "start": 107,
+          "end": 117,
+          "url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/auth.ts#L107-L117"
+        },
+        "line": 108,
+        "quote": "await limit(\"login:\" + req.ip, 40);",
+        "search_ms": 3,
+        "total_ms": 4690
+      },
+      "pass": false,
+      "review": "Incomplete answer. The limit argument is 40 per IP."
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "Why does checkFactor compare step with last_step?",
+        "path": "src/sessions.ts",
+        "line": 25,
+        "reference": "Reject repeated or older time steps.",
+        "pattern": "replay|reuse|older|repeat|previous|greater|oldstep|already"
+      },
+      "bm25": 1,
+      "hybrid": 1,
+      "result": {
+        "repo": "accessforge",
+        "question": "Why does checkFactor compare step with last_step?",
+        "status": "answered",
+        "answer": "The checkFactor function compares the current step with the last step to ensure that the code is not reused. If the current step is less than or equal to the last step, the function fails with a 401 status code.",
+        "source": {
+          "repo": "accessforge",
+          "path": "src/sessions.ts",
+          "start": 16,
+          "end": 28,
+          "url": "https://github.com/abatus04/accessforge/blob/f87686e94e946f91d7157f2f17cff924b1d50f04/src/sessions.ts#L16-L28"
+        },
+        "line": 25,
+        "quote": "if (delta === null || step <= Number(a.last_step))",
+        "search_ms": 3,
+        "total_ms": 8026
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "Which SMS provider delivers login codes?"
+      },
+      "bm25": null,
+      "hybrid": null,
+      "result": {
+        "repo": "accessforge",
+        "question": "Which SMS provider delivers login codes?",
+        "status": "abstained",
+        "reason": "weak_match",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 3,
+        "total_ms": 3
+      },
+      "pass": true
+    },
+    {
+      "case": {
+        "repo": "accessforge",
+        "question": "What is the GitHub OAuth callback URL?"
+      },
+      "bm25": null,
+      "hybrid": null,
+      "result": {
+        "repo": "accessforge",
+        "question": "What is the GitHub OAuth callback URL?",
+        "status": "abstained",
+        "reason": "no_evidence",
+        "answer": "I couldn't verify an answer in this snapshot.",
+        "search_ms": 3,
+        "total_ms": 3
+      },
+      "pass": true
+    }
+  ]
+}

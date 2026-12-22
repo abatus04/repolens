@@ -1,0 +1,14 @@
+services:
+  model:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:717b514ae769fce39288dcc6eec8f19314d19e8339020881beae7fce03e6928e
+    ports:
+      - "127.0.0.1:18629:8080"
+    volumes:
+      - type: bind
+        source: ./.cache/qwen.gguf
+        target: /model.gguf
+        read_only: true
+        bind:
+          create_host_path: false
+    command: ["--host", "0.0.0.0", "--port", "8080", "-m", "/model.gguf",
+              "--alias", "qwen-coder", "-c", "4096", "-np", "1", "-t", "8", "--threads-batch", "8"]

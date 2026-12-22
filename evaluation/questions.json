@@ -1,0 +1,218 @@
+[
+  {
+    "repo": "syncwave",
+    "question": "How long is the diagnostics batch window in milliseconds?",
+    "path": "server/diagnosticsBatch.js",
+    "line": 6,
+    "reference": "100 ms",
+    "pattern": "100"
+  },
+  {
+    "repo": "syncwave",
+    "question": "How long do Redis checkpoints live in seconds?",
+    "path": "server/checkpoints.js",
+    "line": 5,
+    "reference": "300 seconds",
+    "pattern": "300"
+  },
+  {
+    "repo": "syncwave",
+    "question": "What is the upload token TTL in milliseconds?",
+    "path": "server/uploadTokens.js",
+    "line": 9,
+    "reference": "30,000 ms",
+    "pattern": "30000"
+  },
+  {
+    "repo": "syncwave",
+    "question": "How long does an empty room survive before cleanup?",
+    "path": "server/roomManager.js",
+    "line": 10,
+    "reference": "30 seconds",
+    "pattern": "30"
+  },
+  {
+    "repo": "syncwave",
+    "question": "What is the default sample count for clock sync?",
+    "path": "client/src/clockSync.js",
+    "line": 7,
+    "reference": "9 samples",
+    "pattern": "9"
+  },
+  {
+    "repo": "syncwave",
+    "question": "How many consecutive drift violations are required by default?",
+    "path": "client/src/driftMonitor.js",
+    "line": 6,
+    "reference": "2 violations",
+    "pattern": "2"
+  },
+  {
+    "repo": "syncwave",
+    "question": "What scheduling lead in milliseconds is used for recovery?",
+    "path": "client/src/recoveryState.js",
+    "line": 23,
+    "reference": "300 ms",
+    "pattern": "300"
+  },
+  {
+    "repo": "syncwave",
+    "question": "Why read the live room at diagnostics flush time?",
+    "path": "server/diagnosticsBatch.js",
+    "line": 4,
+    "reference": "A newer seek or leave must win.",
+    "pattern": "seek|leave"
+  },
+  {
+    "repo": "syncwave",
+    "question": "Which Spotify OAuth scopes allow premium playback?"
+  },
+  {
+    "repo": "syncwave",
+    "question": "Which S3 bucket stores uploaded songs?"
+  },
+  {
+    "repo": "stackshift",
+    "question": "What is the node cap in the search implementation?",
+    "path": "src/search.cpp",
+    "line": 32,
+    "reference": "240,000 nodes",
+    "pattern": "240000"
+  },
+  {
+    "repo": "stackshift",
+    "question": "How does weighted search rank a state in terms of g and h?",
+    "path": "src/search.cpp",
+    "line": 67,
+    "reference": "g + 2*h",
+    "pattern": "g\\+2\\*?h"
+  },
+  {
+    "repo": "stackshift",
+    "question": "What happens when recursive search reaches its depth limit?",
+    "path": "src/search.cpp",
+    "line": 141,
+    "reference": "Set status to depth and return Infinite.",
+    "pattern": "infinite"
+  },
+  {
+    "repo": "stackshift",
+    "question": "What is the default budget in Options?",
+    "path": "include/yard.hpp",
+    "line": 59,
+    "reference": "30,000",
+    "pattern": "30000"
+  },
+  {
+    "repo": "stackshift",
+    "question": "What must be on top for a move to the truck to be legal?",
+    "path": "src/yard.cpp",
+    "line": 56,
+    "reference": "The next item in the required order.",
+    "pattern": "next"
+  },
+  {
+    "repo": "stackshift",
+    "question": "Why does symmetry sort only the lookup key?",
+    "path": "src/yard.cpp",
+    "line": 86,
+    "reference": "Replay needs real column indices.",
+    "pattern": "replay|indice"
+  },
+  {
+    "repo": "stackshift",
+    "question": "What is the maximum stack height in the yard?",
+    "path": "include/yard.hpp",
+    "line": 10,
+    "reference": "6",
+    "pattern": "6"
+  },
+  {
+    "repo": "stackshift",
+    "question": "When does improve prune a previously seen state?",
+    "path": "src/search.cpp",
+    "line": 60,
+    "reference": "Existing cost is less than or equal to g.",
+    "pattern": "<=|equal"
+  },
+  {
+    "repo": "stackshift",
+    "question": "Which CUDA kernel accelerates graph search?"
+  },
+  {
+    "repo": "stackshift",
+    "question": "What PostgreSQL table stores solved yards?"
+  },
+  {
+    "repo": "accessforge",
+    "question": "When does the access JWT expire?",
+    "path": "src/core.ts",
+    "line": 157,
+    "reference": "5 minutes",
+    "pattern": "5m|5minute|300second"
+  },
+  {
+    "repo": "accessforge",
+    "question": "What memoryCost is configured for password hashing?",
+    "path": "src/core.ts",
+    "line": 100,
+    "reference": "19456",
+    "pattern": "19456"
+  },
+  {
+    "repo": "accessforge",
+    "question": "How does the mail outbox query skip rows locked by other workers?",
+    "path": "src/mail.ts",
+    "line": 55,
+    "reference": "FOR UPDATE SKIP LOCKED",
+    "pattern": "skiplocked"
+  },
+  {
+    "repo": "accessforge",
+    "question": "Which audit event is recorded for refresh reuse?",
+    "path": "src/sessions.ts",
+    "line": 81,
+    "reference": "session.refresh_reuse",
+    "pattern": "session\\.refreshreuse"
+  },
+  {
+    "repo": "accessforge",
+    "question": "How long are grants cached in Redis by the organization permission check?",
+    "path": "src/orgs.ts",
+    "line": 143,
+    "reference": "120 seconds",
+    "pattern": "120|2min"
+  },
+  {
+    "repo": "accessforge",
+    "question": "Which permission is added to the manager list to form permissions?",
+    "path": "src/orgs.ts",
+    "line": 24,
+    "reference": "audit.read",
+    "pattern": "audit\\.read"
+  },
+  {
+    "repo": "accessforge",
+    "question": "What login limit is applied per IP?",
+    "path": "src/auth.ts",
+    "line": 108,
+    "reference": "40",
+    "pattern": "40"
+  },
+  {
+    "repo": "accessforge",
+    "question": "Why does checkFactor compare step with last_step?",
+    "path": "src/sessions.ts",
+    "line": 25,
+    "reference": "Reject repeated or older time steps.",
+    "pattern": "replay|reuse|older|repeat|previous|greater|oldstep|already"
+  },
+  {
+    "repo": "accessforge",
+    "question": "Which SMS provider delivers login codes?"
+  },
+  {
+    "repo": "accessforge",
+    "question": "What is the GitHub OAuth callback URL?"
+  }
+]
