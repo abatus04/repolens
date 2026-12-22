@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-mode="local">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RepoLens · Code questions</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <span class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="17" cy="17" r="13"/><path d="m27 27 9 9M14 13l-4 4 4 4m6-8 4 4-4 4"/>
+  </svg>RepoLens</span>
+  <span id="mode"></span><a href="https://github.com/abatus04/repolens">GitHub ↗</a>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><div class="eyebrow">CODE EXPLORER &nbsp; / &nbsp; 03 REPOSITORIES</div>
+    <h1>Ask the codebase.</h1><p id="intro">Loading the evaluation…</p></div>
+    <a class="guide" href="https://github.com/abatus04/repolens#run-locally">Run locally ↗</a>
+  </div>
+  <nav id="repos" aria-label="Choose repository"></nav>
+  <form id="ask" hidden>
+    <input id="query" type="text" placeholder="Ask about this repository…" aria-label="Your question" minlength="5" maxlength="300" required>
+    <button id="submit">Ask Qwen ↗</button>
+  </form>
+  <div class="grid">
+    <section class="list">
+      <div class="listhead"><b id="questionsTitle">Recorded questions</b><span id="count"></span></div>
+      <input type="search" id="filter" aria-label="Filter recorded questions" placeholder="Filter questions…">
+      <div id="questions"></div>
+    </section>
+    <article id="result" aria-live="polite" tabindex="-1">
+      <div class="line"><span id="case"></span><span id="time"></span></div>
+      <h2 id="question"></h2>
+      <div class="outcome"><strong id="status"></strong><p id="answer"></p></div>
+      <div id="source" hidden>
+        <div class="file"><span id="path"></span><a id="link" target="_blank" rel="noopener">Open source ↗</a></div>
+        <pre><span id="number"></span><code id="quote"></code></pre>
+      </div>
+      <div id="review" hidden></div>
+      <div class="foot"><span id="rev"></span><span>Qwen2.5-Coder · 1.5B</span></div>
+    </article>
+  </div>
+  <details open>
+    <summary>Evaluation <span>30 development questions</span></summary>
+    <div id="scores"></div>
+    <p>Hit@1 counts questions where the first result contains the reference line. A citation can still support a mistaken explanation. <a href="https://github.com/abatus04/repolens/tree/main/evaluation">Inspect results ↗</a></p>
+  </details>
+</main>
+</body></html>
